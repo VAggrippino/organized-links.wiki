@@ -1,0 +1,1 @@
+Initial mockup of the application was created using Diagrams.net and can be found [on Google Drive](https://drive.google.com/file/d/144fFPwLDYWChyF-H-beGVI75Ehylq5my/view?usp=sharing).
